@@ -1,0 +1,25 @@
+{
+  "name": "downloader-for-instagram",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Firefox extension that downloads photos, videos, reels, stories and highlights from Instagram.",
+  "license": "MIT",
+  "homepage": "https://github.com/madmaxohyeah/instagram-downloader",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/madmaxohyeah/instagram-downloader.git"
+  },
+  "bugs": "https://github.com/madmaxohyeah/instagram-downloader/issues",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "web-ext run",
+    "test": "node test/e2e.mjs",
+    "lint": "web-ext lint",
+    "build": "web-ext build"
+  },
+  "devDependencies": {
+    "web-ext": "^10.2.0"
+  }
+}

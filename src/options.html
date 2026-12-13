@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Downloader for Instagram settings</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 14px/1.5 system-ui, sans-serif; margin: 16px; max-width: 520px; }
+    label { display: block; font-weight: 600; margin-top: 14px; }
+    input { box-sizing: border-box; width: 100%; margin-top: 4px; padding: 6px 8px; font: 14px ui-monospace, monospace; }
+    label.check { display: flex; align-items: center; gap: 8px; margin-top: 18px; }
+    label.check input { width: auto; margin: 0; }
+    small, p { color: GrayText; }
+    code { font-size: 12px; }
+    output { font-family: ui-monospace, monospace; word-break: break-all; }
+  </style>
+</head>
+<body>
+  <form>
+    <label>File name
+      <input name="template" spellcheck="false" autocomplete="off">
+    </label>
+    <small>
+      <code>{username}</code> <code>{date}</code> <code>{time}</code> <code>{code}</code>
+      <code>{id}</code> <code>{index}</code> (slide number, empty for single posts)
+    </small>
+
+    <label>Folder inside your downloads folder
+      <input name="folder" spellcheck="false" autocomplete="off">
+    </label>
+    <small>Leave empty to save straight into your downloads folder.</small>
+
+    <label class="check"><input type="checkbox" name="videoControls"> Show Firefox's video controls</label>
+    <small>Pause, seek, change the volume or go full screen on Instagram videos. Turn this off to get Instagram's own tap-to-mute back.</small>
+  </form>
+  <p>Example: <output></output></p>
+  <script src="shared.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
