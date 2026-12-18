@@ -564,7 +564,7 @@
       if (!result?.ok) throw new Error(result?.error || 'The download could not be started');
       setState(button, 'done');
     } catch (error) {
-      console.warn('[Downloader for Instagram]', error);
+      console.warn('[Video Downloader for Instagram]', error);
       setState(button, 'error', error.message);
     } finally {
       busy = false;
