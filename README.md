@@ -1,6 +1,6 @@
 # Photo & Video Downloader for Instagram
 
-**An Instagram downloader for Firefox.** Save photos, videos, reels, stories, highlights, whole carousels and profile pictures from instagram.com with one click, in the highest quality Instagram serves. Built for the current Instagram website (version 1.0.1, December 2026), collects no data, open source.
+**An Instagram downloader for Firefox.** Save photos, videos, reels, stories, highlights, whole carousels and profile pictures from instagram.com with one click, in the highest quality Instagram serves. Built for the current Instagram website (version 1.0.2, December 2026), collects no data, open source.
 
 **[Get it for Firefox on Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/downloader-for-instagram-media/)**
 
@@ -18,7 +18,7 @@ Open [instagram.com](https://www.instagram.com) while logged in and **hover over
 | Story, highlight | The story you are viewing |
 | Profile page | The profile picture (hover over it) |
 
-Files go to `Downloads/Instagram/`, named like `natgeo_2025-12-12_10-00-00_3791045563830416397.jpg`. The button turns green when the download starts, or red with the reason when it can't (for example "Log in to Instagram to download.").
+Files go to `Downloads/Instagram/`, named like `jane.doe_2025-12-12_10-00-00_3791045563830416397.jpg`. The button turns green when the download starts, or red with the reason when it can't (for example "Log in to Instagram to download.").
 
 **Videos get Firefox's own controls** while the mouse is over them: pause, seek, volume and full screen. Instagram's captions, names and buttons stay clickable, and on stories the reply box moves up to make room.
 
@@ -53,7 +53,7 @@ When you click Download, the extension asks `www.instagram.com` for the media's 
 ## FAQ
 
 **Does it work with the new Instagram?**
-Yes. Version 1.0.1 was released in December 2026 for the current Instagram website. If something breaks after an Instagram update, please [open an issue](https://github.com/madmaxohyeah/instagram-downloader/issues).
+Yes. Version 1.0.2 was released in December 2026 for the current Instagram website. If something breaks after an Instagram update, please [open an issue](https://github.com/madmaxohyeah/instagram-downloader/issues).
 
 **Does it download in full quality?**
 It saves the largest photo size and the highest video resolution that Instagram serves.

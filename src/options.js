@@ -2,7 +2,7 @@
 
 const form = document.forms[0];
 const example = document.querySelector('output');
-const sample = { username: 'natgeo', takenAt: 1765530000, code: 'DgxsxNoEWsd', id: '3791045563830416397', index: 2 };
+const sample = { username: 'jane.doe', takenAt: 1765530000, code: 'DgxsxNoEWsd', id: '3791045563830416397', index: 2 };
 
 function update() {
   const settings = {

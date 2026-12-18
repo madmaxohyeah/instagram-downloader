@@ -1,6 +1,6 @@
 {
   "name": "photo-video-downloader-for-instagram",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "Instagram downloader for Firefox: save photos, videos, reels, stories and highlights with one click.",
   "license": "MIT",
