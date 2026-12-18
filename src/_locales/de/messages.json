@@ -1,4 +1,8 @@
 {
-  "name": { "message": "Video Downloader für Instagram – Reels & Stories" },
-  "description": { "message": "Lade Videos, Reels, Fotos, Stories und Highlights von Instagram mit einem Klick herunter. Dazu Firefox-Videosteuerung." }
+  "name": {
+    "message": "Foto- & Video-Downloader für Instagram"
+  },
+  "description": {
+    "message": "Lade Fotos, Videos, Reels, Stories und Highlights von Instagram mit einem Klick herunter. Dazu Firefox-Videosteuerung."
+  }
 }

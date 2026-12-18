@@ -1,4 +1,4 @@
-# Video Downloader for Instagram – Reels & Stories
+# Photo & Video Downloader for Instagram
 
 A Firefox extension that saves photos, videos, reels, stories, highlights and profile pictures from Instagram with one click, in the largest size Instagram offers.
 
@@ -22,7 +22,7 @@ Files go to `Downloads/Instagram/`, named like `natgeo_2025-12-12_10-00-00_37910
 
 ## Settings
 
-In `about:addons`, open **Video Downloader for Instagram** and click **Preferences**.
+In `about:addons`, open **Photo & Video Downloader for Instagram** and click **Preferences**.
 
 - **File name**, with these placeholders:
 
@@ -57,7 +57,7 @@ npm install      # installs web-ext, Mozilla's extension tool
 npm start        # opens Firefox with the extension loaded
 npm test         # runs the extension in headless Firefox against a local fake Instagram
 npm run lint     # Mozilla's add-on checks
-npm run build    # creates dist/video-downloader-for-instagram-<version>.zip
+npm run build    # creates dist/photo-video-downloader-for-instagram-<version>.zip
 ```
 
 Set `FIREFOX` to the Firefox executable if `npm test` can't find it.
@@ -74,7 +74,7 @@ Where the media details come from (check these first if downloads break after an
 1. Raise `version` in `src/manifest.json`.
 2. Run `npm run lint`, `npm test` and `npm run build`.
 3. Upload the zip from `dist/` at [addons.mozilla.org/developers](https://addons.mozilla.org/developers/). Choose Firefox only, not Firefox for Android: the button needs a mouse.
-4. Copy the listing text and reviewer notes from [STORE.md](STORE.md). No source upload is needed, as nothing is minified or bundled.
+4. Copy the listing texts from [LISTING.md](LISTING.md) and the reviewer notes from [STORE.md](STORE.md). No source upload is needed, as nothing is minified or bundled.
 
 ## License
 
