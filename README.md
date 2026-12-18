@@ -1,8 +1,10 @@
 # Photo & Video Downloader for Instagram
 
-A Firefox extension that saves photos, videos, reels, stories, highlights and profile pictures from Instagram with one click, in the largest size Instagram offers.
+**An Instagram downloader for Firefox.** Save photos, videos, reels, stories, highlights, whole carousels and profile pictures from instagram.com with one click, in the highest quality Instagram serves. Built for the current Instagram website (version 1.0.1, December 2026), collects no data, open source.
 
-Not affiliated with Instagram or Meta.
+**[Get it for Firefox on Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/downloader-for-instagram-media/)**
+
+Not affiliated with, endorsed by or sponsored by Instagram or Meta. Please only download content you have the right to use.
 
 ## How to use
 
@@ -39,7 +41,7 @@ In `about:addons`, open **Photo & Video Downloader for Instagram** and click **P
 
 ## Install
 
-- **From Mozilla Add-ons**: click *Add to Firefox* on the add-on's page.
+- **From Mozilla Add-ons**: click *Add to Firefox* on [the add-on's page](https://addons.mozilla.org/firefox/addon/downloader-for-instagram-media/).
 - **To try it out**: open `about:debugging#/runtime/this-firefox`, click *Load Temporary Add-on* and pick `src/manifest.json`. Firefox removes it again when it restarts.
 
 Needs Firefox 140 or newer on a desktop computer.
@@ -47,6 +49,26 @@ Needs Firefox 140 or newer on a desktop computer.
 ## Privacy
 
 When you click Download, the extension asks `www.instagram.com` for the media's details using your existing login, then downloads the files from Instagram's media servers with Firefox's download manager. Your settings stay in Firefox. There are no analytics, ads or servers of its own.
+
+## FAQ
+
+**Does it work with the new Instagram?**
+Yes. Version 1.0.1 was released in December 2026 for the current Instagram website. If something breaks after an Instagram update, please [open an issue](https://github.com/madmaxohyeah/instagram-downloader/issues).
+
+**Does it download in full quality?**
+It saves the largest photo size and the highest video resolution that Instagram serves.
+
+**Can I download all photos of a carousel at once?**
+Yes. The **All** button saves every slide of the post; **Download** saves only the current one.
+
+**Can I download Instagram stories anonymously?**
+No. You must be logged in, and Instagram may show you as a viewer, just as when you watch a story normally.
+
+**Does it work on private accounts?**
+Only for content your own Instagram account can already see.
+
+**Does it work on Firefox for Android or in Chrome?**
+No. It needs Firefox 140 or newer on Windows, macOS or Linux, because the button appears when you hover with the mouse.
 
 ## Development
 

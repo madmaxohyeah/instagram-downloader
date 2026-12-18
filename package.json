@@ -1,8 +1,8 @@
 {
-  "name": "downloader-for-instagram",
-  "version": "1.0.0",
+  "name": "photo-video-downloader-for-instagram",
+  "version": "1.0.1",
   "private": true,
-  "description": "Firefox extension that downloads photos, videos, reels, stories and highlights from Instagram.",
+  "description": "Instagram downloader for Firefox: save photos, videos, reels, stories and highlights with one click.",
   "license": "MIT",
   "homepage": "https://github.com/madmaxohyeah/instagram-downloader",
   "repository": {
