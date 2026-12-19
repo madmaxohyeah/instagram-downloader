@@ -342,12 +342,15 @@
   // Instagram covers its videos with layers that catch every click. While the mouse is over a
   // video, clicks pass through the layers that cover it, so Firefox's controls (play, pause, seek,
   // volume, full screen) work. Smaller parts of those layers, such as captions, names and
-  // buttons, stay clickable.
+  // buttons, stay clickable; small buttons in the way of the bar, like Instagram's own volume
+  // button, move up just above it.
   const BAR_HEIGHT = 40; // px; Firefox's control bar
   const ROW_HEIGHT = 90; // px; the tallest row that is moved above the bar
+  const BUTTON_SIZE = 48; // px; the largest button that is moved above the bar
   const FIELDS = 'input, textarea, [contenteditable="true"]';
+  const BUTTONS = 'button, [role="button"], [role="slider"]';
   let videoControls = true;
-  let controlled = null; // { video, hadControls, changed: [[element, property, our value, old value, old priority]] }
+  let controlled = null; // { video, hadControls, onVolume, changed: [[element, property, our value, old value, old priority]] }
 
   browser.storage.local.get({ videoControls: true }).then((s) => (videoControls = s.videoControls));
   browser.storage.onChanged.addListener((changes) => {
@@ -370,15 +373,20 @@
       el.style.setProperty(property, value, 'important');
       changed.push([el, property, el.style.getPropertyValue(property), ...old]);
     };
-    // Big parts are layers too: go inside. Parts beside or above the bar stay clickable, parts
-    // across its top edge are split further, and parts in the bar are hidden (text fields excepted).
+    // Big parts are layers too: go inside. Parts beside or above the bar stay clickable, small
+    // buttons in its way move up, parts across its top edge are split further, and other parts in
+    // the bar are hidden (text fields excepted).
+    const buttons = [];
     const keepParts = (layer) => {
       for (const child of layer.children) {
         const r = child.getBoundingClientRect();
         const beside = r.right <= rect.left || r.left >= rect.right || r.top >= rect.bottom;
         if (overlaps(r, rect)) keepParts(child);
         else if (beside || r.bottom <= barTop) set(child, 'pointer-events', 'auto');
-        else if (r.top < barTop && child.children.length) keepParts(child);
+        else if (isButton(child, r)) {
+          set(child, 'pointer-events', 'auto');
+          buttons.push(child);
+        } else if (r.top < barTop && child.children.length) keepParts(child);
         else if ((r.top + r.bottom) / 2 <= barTop || child.matches(FIELDS) || child.querySelector(FIELDS)) {
           set(child, 'pointer-events', 'auto');
         } else {
@@ -393,14 +401,65 @@
       set(el, 'pointer-events', 'none');
       keepParts(el);
     }
-    // Rows still on top of the bar, like the reply box on stories, move up just above it.
-    // `translate` moves them without changing any layout.
-    for (const row of rowsOverBar(video, rect)) {
-      const lift = Math.ceil(row.getBoundingClientRect().bottom - (barTop - 4));
-      if (lift > 0) set(row, 'translate', `0 -${lift}px`);
+    // Rows still on top of the bar, like the reply box on stories, and the small buttons found
+    // above move up just above it (a button inside a row moves with it). `translate` moves them
+    // without changing any layout.
+    const rows = rowsOverBar(video, rect);
+    for (const part of [...rows, ...buttons.filter((b) => !rows.some((row) => row.contains(b)))]) {
+      const lift = Math.ceil(part.getBoundingClientRect().bottom - (barTop - 4));
+      if (lift > 0) set(part, 'translate', `0 -${lift}px`);
     }
-    controlled = { video, changed, hadControls: video.controls };
+    controlled = { video, changed, hadControls: video.controls, ...watchSound(video) };
     video.controls = true;
+  }
+
+  const isButton = (el, r) => r.width <= BUTTON_SIZE && r.height <= BUTTON_SIZE && (el.matches(BUTTONS) || el.querySelector(BUTTONS));
+
+  // Firefox's bar changes the sound of the video only. Instagram keeps its own sound setting and
+  // puts it back whenever the video starts again. Instagram's page sets `muted` on the video, the
+  // bar does not, and the bar's clicks never reach the page: so note every value the page sets,
+  // and a change to another value came from the bar. Then press Instagram's volume button too.
+  function watchSound(video) {
+    let fromPage = video.muted;
+    Object.defineProperty(video.wrappedJSObject, 'muted', {
+      configurable: true,
+      get: exportFunction(() => video.muted, window),
+      set: exportFunction((value) => {
+        fromPage = Boolean(value);
+        video.muted = value;
+      }, window),
+    });
+    const onVolume = () => {
+      if (video.muted !== fromPage) syncSound(video);
+    };
+    video.addEventListener('volumechange', onVolume);
+    return { onVolume };
+  }
+
+  // Instagram sets the video to its new setting after a press. If that is not the one chosen in
+  // the bar, Instagram already had that one, and a second press puts it back.
+  function syncSound(video) {
+    const button = soundButton(video);
+    if (!button) return;
+    const muted = video.muted;
+    button.click();
+    setTimeout(() => {
+      if (video.muted !== muted) button.click();
+    }, 300);
+  }
+
+  // Instagram's volume button on a video: a small element marked as a slider.
+  function soundButton(video) {
+    const rect = video.getBoundingClientRect();
+    for (let el = video.parentElement, i = 0; el && i < 10; el = el.parentElement, i++) {
+      for (const slider of el.querySelectorAll('[role="slider"]')) {
+        const r = slider.getBoundingClientRect();
+        if (r.width && r.width <= BUTTON_SIZE && r.height <= BUTTON_SIZE && overlaps(rect, r)) {
+          return slider.querySelector('[role="button"]') || slider;
+        }
+      }
+    }
+    return null;
   }
 
   // What sits on top of the bottom edge of the video, each widened to its row (at most ROW_HEIGHT).
@@ -426,6 +485,8 @@
       else el.style.removeProperty(property);
     }
     controlled.video.controls = controlled.hadControls;
+    controlled.video.removeEventListener('volumechange', controlled.onVolume);
+    delete controlled.video.wrappedJSObject.muted;
     controlled = null;
   }
 

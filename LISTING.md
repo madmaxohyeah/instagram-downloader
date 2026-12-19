@@ -11,7 +11,7 @@ Fields that are the same in every language:
 - **License:** MIT. **Privacy policy:** none (the add-on collects no data).
 - **Icon:** upload `src/icons/icon-128.png` under Images.
 
-When you publish a new version, update the version and month in the description ("1.0.2, December 2026") so the "works with the current Instagram" claim stays true.
+When you publish a new version, update the version and month in the description ("1.0.3, December 2026") so the "works with the current Instagram" claim stays true.
 
 ## Languages
 
@@ -48,7 +48,7 @@ Instagram downloader for Firefox: save photos, videos, reels, stories, highlight
 ```text
 Photo & Video Downloader for Instagram is an Instagram downloader for Firefox. Hover over any photo or video on instagram.com, click the Download button in its top-left corner, and the file is saved to your Downloads folder in the highest quality Instagram serves.
 
-Many older Instagram downloaders for Firefox stopped working when Instagram changed its website. This one is new, built for the current Instagram (version 1.0.2, December 2026) and actively maintained.
+Many older Instagram downloaders for Firefox stopped working when Instagram changed its website. This one is new, built for the current Instagram (version 1.0.3, December 2026) and actively maintained.
 
 WHAT YOU CAN DOWNLOAD
 • Photos, in the largest size Instagram serves
@@ -81,7 +81,7 @@ Firefox 140 or newer on Windows, macOS or Linux, and an Instagram login. Not for
 FREQUENTLY ASKED QUESTIONS
 
 Does it work with the new Instagram?
-Yes. Version 1.0.2 was released in December 2026 for the current Instagram website, and the add-on is actively maintained.
+Yes. Version 1.0.3 was released in December 2026 for the current Instagram website, and the add-on is actively maintained.
 
 Does it download in full quality?
 It saves the largest photo size and the highest video resolution that Instagram serves.
@@ -111,10 +111,10 @@ Report a bug: https://github.com/madmaxohyeah/instagram-downloader/issues
 Not affiliated with, endorsed by or sponsored by Instagram or Meta. Please only download content you have the right to use.
 ```
 
-### Release notes for 1.0.2
+### Release notes for 1.0.3
 
 ```text
-The example file name on the settings page now fits on one line.
+Instagram's volume button no longer sits under Firefox's full-screen button: it moves just above the video controls. Sound turned on or off in Firefox's video controls now stays that way when the video starts again.
 ```
 
 ## de
@@ -138,7 +138,7 @@ Instagram-Downloader für Firefox: Fotos, Videos, Reels, Stories, Highlights und
 ```text
 Foto- & Video-Downloader für Instagram ist ein Instagram-Downloader für Firefox. Fahre auf instagram.com mit der Maus über ein Foto oder Video, klicke auf den „Download“-Knopf oben links, und die Datei landet in der besten Qualität, die Instagram liefert, in deinem Download-Ordner.
 
-Viele ältere Instagram-Downloader für Firefox funktionieren nicht mehr, seit Instagram seine Website umgebaut hat. Dieser hier ist neu, für das aktuelle Instagram gebaut (Version 1.0.2, Dezember 2026) und wird aktiv gepflegt.
+Viele ältere Instagram-Downloader für Firefox funktionieren nicht mehr, seit Instagram seine Website umgebaut hat. Dieser hier ist neu, für das aktuelle Instagram gebaut (Version 1.0.3, Dezember 2026) und wird aktiv gepflegt.
 
 DAS KANNST DU HERUNTERLADEN
 • Fotos in der größten Auflösung, die Instagram liefert
@@ -171,7 +171,7 @@ Firefox 140 oder neuer unter Windows, macOS oder Linux und ein Instagram-Konto. 
 HÄUFIGE FRAGEN
 
 Funktioniert es mit dem neuen Instagram?
-Ja. Version 1.0.2 ist im Dezember 2026 für die aktuelle Instagram-Website erschienen, und das Add-on wird aktiv gepflegt.
+Ja. Version 1.0.3 ist im Dezember 2026 für die aktuelle Instagram-Website erschienen, und das Add-on wird aktiv gepflegt.
 
 Lädt es in voller Qualität herunter?
 Es speichert die größte Fotogröße und die höchste Videoauflösung, die Instagram liefert.
@@ -201,10 +201,10 @@ Fehler melden: https://github.com/madmaxohyeah/instagram-downloader/issues
 Nicht mit Instagram oder Meta verbunden, nicht von ihnen unterstützt oder gesponsert. Lade bitte nur Inhalte herunter, die du verwenden darfst.
 ```
 
-### Release notes for 1.0.2
+### Release notes for 1.0.3
 
 ```text
-Das Beispiel für den Dateinamen in den Einstellungen passt jetzt in eine Zeile.
+Die Lautstärke-Taste von Instagram liegt nicht mehr unter der Vollbild-Taste von Firefox, sondern direkt über der Videosteuerung. Ton, den du in der Firefox-Videosteuerung ein- oder ausschaltest, bleibt jetzt so, wenn das Video von vorn beginnt.
 ```
 
 ## fr
@@ -228,7 +228,7 @@ Téléchargeur Instagram pour Firefox : enregistrez photos, vidéos, reels, stor
 ```text
 Téléchargeur de photos et vidéos pour Instagram est un téléchargeur Instagram pour Firefox. Pour télécharger une photo ou une vidéo Instagram, survolez-la sur instagram.com, cliquez sur le bouton « Download » dans son coin supérieur gauche, et le fichier est enregistré dans votre dossier Téléchargements, dans la meilleure qualité fournie par Instagram.
 
-Beaucoup d'anciens téléchargeurs Instagram pour Firefox ont cessé de fonctionner quand Instagram a modifié son site. Celui-ci est nouveau, conçu pour l'Instagram actuel (version 1.0.2, décembre 2026) et activement maintenu.
+Beaucoup d'anciens téléchargeurs Instagram pour Firefox ont cessé de fonctionner quand Instagram a modifié son site. Celui-ci est nouveau, conçu pour l'Instagram actuel (version 1.0.3, décembre 2026) et activement maintenu.
 
 CE QUE VOUS POUVEZ TÉLÉCHARGER
 • Les photos, dans la plus grande taille fournie par Instagram
@@ -261,7 +261,7 @@ Firefox 140 ou une version plus récente sous Windows, macOS ou Linux, et un com
 QUESTIONS FRÉQUENTES
 
 Est-ce que ça marche avec le nouvel Instagram ?
-Oui. La version 1.0.2 est sortie en décembre 2026 pour le site Instagram actuel, et l'extension est activement maintenue.
+Oui. La version 1.0.3 est sortie en décembre 2026 pour le site Instagram actuel, et l'extension est activement maintenue.
 
 Est-ce que les fichiers sont téléchargés en pleine qualité ?
 L'extension enregistre la plus grande taille de photo et la plus haute résolution vidéo fournies par Instagram.
@@ -291,10 +291,10 @@ Signaler un bug : https://github.com/madmaxohyeah/instagram-downloader/issues
 Non affilié à Instagram ni à Meta, ni approuvé ou sponsorisé par eux. Merci de ne télécharger que des contenus que vous avez le droit d'utiliser.
 ```
 
-### Release notes for 1.0.2
+### Release notes for 1.0.3
 
 ```text
-Dans les paramètres, l'exemple de nom de fichier tient désormais sur une seule ligne.
+Le bouton de volume d'Instagram n'est plus caché sous le bouton plein écran de Firefox : il se place juste au-dessus des contrôles vidéo. Le son activé ou coupé dans les contrôles vidéo de Firefox reste ainsi quand la vidéo recommence.
 ```
 
 ## es-ES
@@ -318,7 +318,7 @@ Descargador de Instagram para Firefox: guarda fotos, videos, reels, historias, h
 ```text
 Descargador de fotos y videos para Instagram es un descargador de Instagram para Firefox. Para descargar videos y fotos de Instagram, pasa el cursor sobre cualquiera de ellos en instagram.com, haz clic en el botón "Download" de su esquina superior izquierda y el archivo se guarda en tu carpeta Descargas en la máxima calidad que ofrece Instagram.
 
-Muchos descargadores de Instagram para Firefox más antiguos dejaron de funcionar cuando Instagram cambió su sitio web. Este es nuevo, está hecho para el Instagram actual (versión 1.0.2, diciembre de 2026) y se mantiene de forma activa.
+Muchos descargadores de Instagram para Firefox más antiguos dejaron de funcionar cuando Instagram cambió su sitio web. Este es nuevo, está hecho para el Instagram actual (versión 1.0.3, diciembre de 2026) y se mantiene de forma activa.
 
 QUÉ PUEDES DESCARGAR
 • Fotos, en el tamaño más grande que ofrece Instagram
@@ -351,7 +351,7 @@ Firefox 140 o posterior en Windows, macOS o Linux, y una sesión iniciada en Ins
 PREGUNTAS FRECUENTES
 
 ¿Funciona con el nuevo Instagram?
-Sí. La versión 1.0.2 se publicó en diciembre de 2026 para el sitio web actual de Instagram, y la extensión se mantiene de forma activa.
+Sí. La versión 1.0.3 se publicó en diciembre de 2026 para el sitio web actual de Instagram, y la extensión se mantiene de forma activa.
 
 ¿Descarga en calidad completa?
 Guarda el tamaño de foto más grande y la resolución de video más alta que ofrece Instagram.
@@ -381,10 +381,10 @@ Informar de un error: https://github.com/madmaxohyeah/instagram-downloader/issue
 No está afiliada a Instagram ni a Meta, ni cuenta con su respaldo o patrocinio. Descarga únicamente contenido que tengas derecho a usar.
 ```
 
-### Release notes for 1.0.2
+### Release notes for 1.0.3
 
 ```text
-En los ajustes, el ejemplo de nombre de archivo ahora cabe en una sola línea.
+El botón de volumen de Instagram ya no queda debajo del botón de pantalla completa de Firefox: ahora se coloca justo encima de los controles de vídeo. El sonido que activas o silencias en los controles de vídeo de Firefox se mantiene cuando el vídeo vuelve a empezar.
 ```
 
 ## pt-BR
@@ -408,7 +408,7 @@ Downloader do Instagram para Firefox: baixe fotos, vídeos, reels, stories, dest
 ```text
 Downloader de fotos e vídeos para o Instagram é um downloader do Instagram para Firefox. Passe o mouse sobre qualquer foto ou vídeo no instagram.com, clique no botão "Download" no canto superior esquerdo e o arquivo é salvo na sua pasta Downloads, na melhor qualidade que o Instagram oferece.
 
-Muitas extensões antigas para baixar do Instagram no Firefox pararam de funcionar quando o Instagram mudou o site. Esta é nova, feita para o Instagram atual (versão 1.0.2, dezembro de 2026) e mantida ativamente.
+Muitas extensões antigas para baixar do Instagram no Firefox pararam de funcionar quando o Instagram mudou o site. Esta é nova, feita para o Instagram atual (versão 1.0.3, dezembro de 2026) e mantida ativamente.
 
 O QUE VOCÊ PODE BAIXAR
 • Fotos, no maior tamanho que o Instagram oferece
@@ -441,7 +441,7 @@ Firefox 140 ou mais recente no Windows, macOS ou Linux, e uma conta do Instagram
 PERGUNTAS FREQUENTES
 
 Funciona com o novo Instagram?
-Sim. A versão 1.0.2 foi lançada em dezembro de 2026 para o site atual do Instagram, e a extensão é mantida ativamente.
+Sim. A versão 1.0.3 foi lançada em dezembro de 2026 para o site atual do Instagram, e a extensão é mantida ativamente.
 
 Baixa em qualidade máxima?
 Ela salva o maior tamanho de foto e a maior resolução de vídeo que o Instagram oferece.
@@ -471,10 +471,10 @@ Relatar um problema: https://github.com/madmaxohyeah/instagram-downloader/issues
 Sem afiliação, endosso ou patrocínio do Instagram ou da Meta. Baixe apenas conteúdo que você tem o direito de usar.
 ```
 
-### Release notes for 1.0.2
+### Release notes for 1.0.3
 
 ```text
-Nas configurações, o exemplo de nome de arquivo agora cabe em uma única linha.
+O botão de volume do Instagram não fica mais embaixo do botão de tela cheia do Firefox: agora ele fica logo acima dos controles de vídeo. O som ligado ou desligado nos controles de vídeo do Firefox continua assim quando o vídeo recomeça.
 ```
 
 ## it
@@ -498,7 +498,7 @@ Downloader Instagram per Firefox: scarica foto, video, reel, storie, storie in e
 ```text
 Downloader di foto e video per Instagram è un downloader Instagram per Firefox. Per scaricare video e foto da Instagram, passa il mouse su uno di essi su instagram.com, fai clic sul pulsante "Download" nell'angolo in alto a sinistra e il file viene salvato nella cartella Download nella massima qualità offerta da Instagram.
 
-Molti downloader Instagram per Firefox meno recenti hanno smesso di funzionare quando Instagram ha modificato il proprio sito. Questo è nuovo, realizzato per l'Instagram attuale (versione 1.0.2, dicembre 2026) e mantenuto attivamente.
+Molti downloader Instagram per Firefox meno recenti hanno smesso di funzionare quando Instagram ha modificato il proprio sito. Questo è nuovo, realizzato per l'Instagram attuale (versione 1.0.3, dicembre 2026) e mantenuto attivamente.
 
 COSA PUOI SCARICARE
 • Foto, nella dimensione più grande offerta da Instagram
@@ -531,7 +531,7 @@ Firefox 140 o versioni successive su Windows, macOS o Linux e un accesso a Insta
 DOMANDE FREQUENTI
 
 Funziona con il nuovo Instagram?
-Sì. La versione 1.0.2 è stata pubblicata a dicembre 2026 per l'attuale sito di Instagram e l'estensione è mantenuta attivamente.
+Sì. La versione 1.0.3 è stata pubblicata a dicembre 2026 per l'attuale sito di Instagram e l'estensione è mantenuta attivamente.
 
 Scarica alla massima qualità?
 Salva la dimensione più grande delle foto e la risoluzione più alta dei video offerte da Instagram.
@@ -561,10 +561,10 @@ Segnala un bug: https://github.com/madmaxohyeah/instagram-downloader/issues
 Non affiliata a Instagram o Meta, né da essi approvata o sponsorizzata. Scarica solo contenuti che hai il diritto di utilizzare.
 ```
 
-### Release notes for 1.0.2
+### Release notes for 1.0.3
 
 ```text
-Nelle impostazioni, l'esempio di nome file ora sta su una sola riga.
+Il pulsante del volume di Instagram non si trova più sotto il pulsante a schermo intero di Firefox: ora si sposta appena sopra i controlli video. L'audio attivato o disattivato nei controlli video di Firefox resta così quando il video ricomincia.
 ```
 
 ## pl
@@ -588,7 +588,7 @@ Pobieranie z Instagrama dla Firefoksa: jednym kliknięciem zapisuj zdjęcia, fil
 ```text
 Pobieranie zdjęć i filmów dla Instagrama to dodatek do pobierania z Instagrama dla Firefoksa. Najedź kursorem na dowolne zdjęcie lub film na instagram.com, kliknij przycisk „Download” w lewym górnym rogu, a plik zostanie zapisany w folderze Pobrane w najwyższej jakości, jaką udostępnia Instagram.
 
-Wiele starszych dodatków do pobierania z Instagrama dla Firefoksa przestało działać, gdy Instagram zmienił swoją stronę. Ten jest nowy, stworzony dla aktualnego Instagrama (wersja 1.0.2, grudzień 2026) i aktywnie rozwijany.
+Wiele starszych dodatków do pobierania z Instagrama dla Firefoksa przestało działać, gdy Instagram zmienił swoją stronę. Ten jest nowy, stworzony dla aktualnego Instagrama (wersja 1.0.3, grudzień 2026) i aktywnie rozwijany.
 
 CO MOŻNA POBRAĆ
 • Zdjęcia – w największym rozmiarze, jaki udostępnia Instagram
@@ -621,7 +621,7 @@ Firefox 140 lub nowszy w systemie Windows, macOS lub Linux oraz zalogowanie na I
 NAJCZĘŚCIEJ ZADAWANE PYTANIA
 
 Czy działa z nowym Instagramem?
-Tak. Wersja 1.0.2 została wydana w grudniu 2026 dla aktualnej strony Instagrama, a dodatek jest aktywnie rozwijany.
+Tak. Wersja 1.0.3 została wydana w grudniu 2026 dla aktualnej strony Instagrama, a dodatek jest aktywnie rozwijany.
 
 Czy pobiera w pełnej jakości?
 Zapisuje największy rozmiar zdjęcia i najwyższą rozdzielczość filmu, jakie udostępnia Instagram.
@@ -651,10 +651,10 @@ Zgłoś błąd: https://github.com/madmaxohyeah/instagram-downloader/issues
 Dodatek nie jest powiązany z firmami Instagram ani Meta, nie jest przez nie wspierany ani sponsorowany. Pobieraj wyłącznie treści, z których masz prawo korzystać.
 ```
 
-### Release notes for 1.0.2
+### Release notes for 1.0.3
 
 ```text
-Przykładowa nazwa pliku w ustawieniach mieści się teraz w jednej linii.
+Przycisk głośności Instagrama nie leży już pod przyciskiem pełnego ekranu Firefoksa: przesuwa się tuż nad sterowanie wideo. Dźwięk włączony lub wyłączony w sterowaniu wideo Firefoksa pozostaje taki, gdy film zaczyna się od nowa.
 ```
 
 ## tr
@@ -678,7 +678,7 @@ Firefox için Instagram indirici: fotoğraf, video, Reels, hikaye, öne çıkanl
 ```text
 Fotoğraf ve Video İndirici – Instagram için, Firefox için bir Instagram indiricidir. instagram.com'da herhangi bir fotoğrafın veya videonun üzerine gelin, sol üst köşedeki "Download" düğmesine tıklayın; dosya, Instagram'ın sunduğu en yüksek kalitede İndirilenler klasörünüze kaydedilir.
 
-Firefox için eski Instagram indiricilerin çoğu, Instagram sitesini değiştirdiğinde çalışmaz hale geldi. Bu eklenti yenidir, güncel Instagram için geliştirilmiştir (sürüm 1.0.2, Aralık 2026) ve aktif olarak güncellenmektedir.
+Firefox için eski Instagram indiricilerin çoğu, Instagram sitesini değiştirdiğinde çalışmaz hale geldi. Bu eklenti yenidir, güncel Instagram için geliştirilmiştir (sürüm 1.0.3, Aralık 2026) ve aktif olarak güncellenmektedir.
 
 NELER İNDİREBİLİRSİNİZ
 • Fotoğraflar: Instagram'ın sunduğu en büyük boyutta
@@ -711,7 +711,7 @@ Windows, macOS veya Linux'ta Firefox 140 veya daha yeni bir sürüm ve Instagram
 SIK SORULAN SORULAR
 
 Yeni Instagram ile çalışıyor mu?
-Evet. 1.0.2 sürümü, güncel Instagram sitesi için Aralık 2026'da yayımlandı ve eklenti aktif olarak güncelleniyor.
+Evet. 1.0.3 sürümü, güncel Instagram sitesi için Aralık 2026'da yayımlandı ve eklenti aktif olarak güncelleniyor.
 
 Tam kalitede indiriyor mu?
 Instagram'ın sunduğu en büyük fotoğraf boyutunu ve en yüksek video çözünürlüğünü kaydeder.
@@ -741,10 +741,10 @@ Hata bildirin: https://github.com/madmaxohyeah/instagram-downloader/issues
 Instagram veya Meta ile bağlantılı değildir; onlar tarafından onaylanmamış ve desteklenmemiştir. Lütfen yalnızca kullanma hakkınız olan içerikleri indirin.
 ```
 
-### Release notes for 1.0.2
+### Release notes for 1.0.3
 
 ```text
-Ayarlar sayfasındaki örnek dosya adı artık tek satıra sığıyor.
+Instagram'ın ses düğmesi artık Firefox'un tam ekran düğmesinin altında kalmıyor: video kontrollerinin hemen üstüne taşınıyor. Firefox video kontrollerinde açıp kapattığın ses, video yeniden başladığında da öyle kalıyor.
 ```
 
 ## ru
@@ -768,7 +768,7 @@ Ayarlar sayfasındaki örnek dosya adı artık tek satıra sığıyor.
 ```text
 «Загрузчик фото и видео для Instagram» — это загрузчик Instagram для Firefox. Чтобы скачать видео или фото из Instagram, наведите курсор на любое фото или видео на instagram.com, нажмите кнопку «Download» в его левом верхнем углу — и файл сохранится в папку «Загрузки» в лучшем качестве, которое отдаёт Instagram.
 
-Многие старые загрузчики Instagram для Firefox перестали работать, когда Instagram изменил свой сайт. Этот — новый: он создан для нынешнего Instagram (версия 1.0.2, декабрь 2026 года) и активно поддерживается.
+Многие старые загрузчики Instagram для Firefox перестали работать, когда Instagram изменил свой сайт. Этот — новый: он создан для нынешнего Instagram (версия 1.0.3, декабрь 2026 года) и активно поддерживается.
 
 ЧТО МОЖНО СКАЧАТЬ
 • Фото — в самом большом размере, который отдаёт Instagram
@@ -801,7 +801,7 @@ Firefox 140 или новее на Windows, macOS или Linux и вход в а
 ЧАСТЫЕ ВОПРОСЫ
 
 Работает ли с новым Instagram?
-Да. Версия 1.0.2 вышла в декабре 2026 года для нынешнего сайта Instagram, и дополнение активно поддерживается.
+Да. Версия 1.0.3 вышла в декабре 2026 года для нынешнего сайта Instagram, и дополнение активно поддерживается.
 
 Скачивает ли в полном качестве?
 Сохраняются самый большой размер фото и самое высокое разрешение видео, которые отдаёт Instagram.
@@ -831,10 +831,10 @@ Firefox 140 или новее на Windows, macOS или Linux и вход в а
 Не связано с Instagram или Meta, не одобрено и не спонсируется ими. Пожалуйста, скачивайте только тот контент, на использование которого у вас есть право.
 ```
 
-### Release notes for 1.0.2
+### Release notes for 1.0.3
 
 ```text
-Пример имени файла в настройках теперь помещается в одну строку.
+Кнопка громкости Instagram больше не находится под кнопкой полноэкранного режима Firefox: теперь она располагается прямо над панелью управления видео. Звук, включённый или выключенный в панели Firefox, сохраняется, когда видео начинается заново.
 ```
 
 ## ja
@@ -858,7 +858,7 @@ Firefox用Instagramダウンローダー。インスタの写真・動画・リ�
 ```text
 「写真＆動画ダウンローダー for Instagram」は、Firefox用のInstagramダウンローダーです。インスタの動画や写真を保存するには、instagram.comで写真や動画にマウスポインターを合わせ、左上に表示される「Download」ボタンをクリックするだけ。Instagramが配信する最高画質のファイルが「ダウンロード」フォルダーに保存されます。
 
-Firefox用の古いInstagramダウンローダーの多くは、Instagramのサイト変更をきっかけに動かなくなりました。このアドオンは現在のInstagram向けに新しく作られ（バージョン1.0.2、2026年12月）、継続的にメンテナンスされています。
+Firefox用の古いInstagramダウンローダーの多くは、Instagramのサイト変更をきっかけに動かなくなりました。このアドオンは現在のInstagram向けに新しく作られ（バージョン1.0.3、2026年12月）、継続的にメンテナンスされています。
 
 ダウンロードできるもの
 • 写真：Instagramが配信する最大サイズ
@@ -891,7 +891,7 @@ Windows、macOS、LinuxのFirefox 140以降と、Instagramへのログインが�
 よくある質問
 
 新しいInstagramでも使えますか？
-はい。バージョン1.0.2は現在のInstagramのサイト向けに2026年12月にリリースされ、アドオンは継続的にメンテナンスされています。
+はい。バージョン1.0.3は現在のInstagramのサイト向けに2026年12月にリリースされ、アドオンは継続的にメンテナンスされています。
 
 高画質のまま保存できますか？
 Instagramが配信する最大サイズの写真と、最高解像度の動画を保存します。
@@ -921,10 +921,10 @@ Instagramのプレーヤーにはない一時停止、シーク、音量調整�
 InstagramおよびMetaとは提携しておらず、承認や後援も受けていません。利用する権利のあるコンテンツだけをダウンロードしてください。
 ```
 
-### Release notes for 1.0.2
+### Release notes for 1.0.3
 
 ```text
-設定ページのファイル名の例が1行に収まるようになりました。
+Instagramの音量ボタンがFirefoxの全画面ボタンの下に重ならなくなり、動画コントロールのすぐ上に表示されるようになりました。Firefoxの動画コントロールでオン・オフした音声は、動画が最初から再生されてもそのまま保たれます。
 ```
 
 ## id
@@ -948,7 +948,7 @@ Downloader Instagram untuk Firefox: simpan foto, video, reels, story, sorotan, d
 ```text
 Pengunduh Foto & Video untuk Instagram adalah downloader Instagram untuk Firefox. Untuk download video atau foto Instagram, arahkan kursor ke foto atau video mana pun di instagram.com, klik tombol "Download" di pojok kiri atasnya, dan berkas akan tersimpan di folder Unduhan dalam kualitas tertinggi yang disediakan Instagram.
 
-Banyak downloader Instagram lama untuk Firefox berhenti berfungsi ketika Instagram mengubah situsnya. Pengaya ini baru, dibuat untuk Instagram saat ini (versi 1.0.2, Desember 2026), dan dikelola secara aktif.
+Banyak downloader Instagram lama untuk Firefox berhenti berfungsi ketika Instagram mengubah situsnya. Pengaya ini baru, dibuat untuk Instagram saat ini (versi 1.0.3, Desember 2026), dan dikelola secara aktif.
 
 YANG BISA DIUNDUH
 • Foto, dalam ukuran terbesar yang disediakan Instagram
@@ -981,7 +981,7 @@ Firefox 140 atau yang lebih baru di Windows, macOS, atau Linux, dan login Instag
 PERTANYAAN YANG SERING DIAJUKAN
 
 Apakah bisa dipakai di Instagram yang baru?
-Ya. Versi 1.0.2 dirilis pada Desember 2026 untuk situs Instagram saat ini, dan pengaya ini dikelola secara aktif.
+Ya. Versi 1.0.3 dirilis pada Desember 2026 untuk situs Instagram saat ini, dan pengaya ini dikelola secara aktif.
 
 Apakah hasil download-nya kualitas penuh?
 Pengaya ini menyimpan ukuran foto terbesar dan resolusi video tertinggi yang disediakan Instagram.
@@ -1011,8 +1011,8 @@ Laporkan bug: https://github.com/madmaxohyeah/instagram-downloader/issues
 Tidak berafiliasi dengan, tidak didukung, dan tidak disponsori oleh Instagram atau Meta. Harap hanya mengunduh konten yang berhak Anda gunakan.
 ```
 
-### Release notes for 1.0.2
+### Release notes for 1.0.3
 
 ```text
-Contoh nama file di halaman pengaturan kini muat dalam satu baris.
+Tombol volume Instagram tidak lagi berada di bawah tombol layar penuh Firefox: kini tombol itu pindah tepat di atas kontrol video. Suara yang kamu nyalakan atau matikan di kontrol video Firefox kini tetap seperti itu saat video diputar ulang.
 ```

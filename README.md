@@ -1,6 +1,6 @@
 # Photo & Video Downloader for Instagram
 
-**An Instagram downloader for Firefox.** Save photos, videos, reels, stories, highlights, whole carousels and profile pictures from instagram.com with one click, in the highest quality Instagram serves. Built for the current Instagram website (version 1.0.2, December 2026), collects no data, open source.
+**An Instagram downloader for Firefox.** Save photos, videos, reels, stories, highlights, whole carousels and profile pictures from instagram.com with one click, in the highest quality Instagram serves. Built for the current Instagram website (version 1.0.3, December 2026), collects no data, open source.
 
 **[Get it for Firefox on Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/downloader-for-instagram-media/)**
 
@@ -53,7 +53,7 @@ When you click Download, the extension asks `www.instagram.com` for the media's 
 ## FAQ
 
 **Does it work with the new Instagram?**
-Yes. Version 1.0.2 was released in December 2026 for the current Instagram website. If something breaks after an Instagram update, please [open an issue](https://github.com/madmaxohyeah/instagram-downloader/issues).
+Yes. Version 1.0.3 was released in December 2026 for the current Instagram website. If something breaks after an Instagram update, please [open an issue](https://github.com/madmaxohyeah/instagram-downloader/issues).
 
 **Does it download in full quality?**
 It saves the largest photo size and the highest video resolution that Instagram serves.

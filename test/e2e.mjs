@@ -89,10 +89,20 @@ const pages = {
   '/natgeo/': page(`${embedded({ user: { pk: '42', username: 'natgeo', hd_profile_pic_url_info: { url: `${CDN}/avatar_hd.jpg` } } })}<main><header><img src="${CDN}/avatar_m.jpg" style="width:150px;height:150px"><h2>natgeo</h2></header>
     <div><a href="/natgeo/p/CAR1/"><img src="${CDN}/car1a_n.jpg?stp=s320" style="width:300px;height:300px;display:block"></a></div></main>`),
   '/plainuser/': page(`<main><header><img src="${CDN}/av150_n.jpg" srcset="${CDN}/av150_n.jpg 150w, ${CDN}/av320_n.jpg 320w" style="width:150px;height:150px"></header></main>`),
-  '/reel/REEL1/': page(`<main><div id="player" style="position:relative;margin-left:100px"><video src="blob:https://www.instagram.com/2" style="${box}"></video>
+  '/reel/REEL1/': page(`<main><div id="player" style="position:relative;width:400px;margin-left:100px"><video src="blob:https://www.instagram.com/2" style="${box}"></video>
     <div id="cover" role="button" style="position:absolute;inset:0"><div style="position:absolute;left:0;right:0;bottom:0">
       <div id="name" style="height:36px"><a href="/natgeo/">natgeo</a> · Follow</div>
-      <div id="caption" style="height:24px">Some caption … more</div></div></div></div></main>`),
+      <div id="caption" style="height:24px">Some caption … more</div></div>
+      <div id="sound" role="slider" aria-label="Adjust volume" style="position:absolute;right:12px;bottom:12px;width:28px;height:28px"><div role="button" style="width:28px;height:28px"></div></div></div></div></main>
+    <script>
+      // Like Instagram: its own sound setting, a volume button that switches it, and the setting
+      // put back on the video whenever it starts again.
+      window.igMuted = true;
+      const reel = document.querySelector('#player video');
+      reel.muted = true;
+      document.querySelector('#sound [role="button"]').addEventListener('click', () => (reel.muted = window.igMuted = !window.igMuted));
+      window.replay = () => (reel.muted = window.igMuted);
+    </script>`),
   '/stories/natgeo/5002/': page(`<section><div><header><time datetime="2025-12-12T00:40:00.000Z">8h</time></header>
     <video src="blob:https://www.instagram.com/3" style="width:400px;height:700px;display:block"></video></div></section>`),
   '/stories/natgeo/': page(`${embedded({ xdt_api__v1__feed__reels_media: { reels_media: [storyReel] } })}<section><div><header><time datetime="${new Date(1765500100e3).toISOString()}">8h</time></header>
@@ -267,6 +277,39 @@ async function videoControls() {
   if (!ok || process.env.VERBOSE) console.log(`      over=${JSON.stringify(over)} away=${JSON.stringify(away)}`);
 }
 
+// Instagram's volume button sits where Firefox's bar has its full-screen button: it moves above the
+// bar. Sound switched in the bar (which sets the video directly, never through the page) is passed
+// on to Instagram's own setting, so it stays when Instagram starts the video again.
+async function soundButton() {
+  await ff.send('browsingContext.navigate', { context: ff.context, url: 'https://www.instagram.com/reel/REEL1/', wait: 'complete' });
+  const [x, y] = await ff.evaluate(`(() => { const r = document.querySelector('video').getBoundingClientRect(); return [Math.round(r.x + r.width / 2), Math.round(r.y + r.height / 3)]; })()`);
+  await ff.send('input.performActions', { context: ff.context, actions: [{ type: 'pointer', id: 'mouse', actions: [{ type: 'pointerMove', x: x - 5, y }, { type: 'pointerMove', x, y, duration: 80 }] }] });
+  await sleep(300);
+  const placed = await ff.evaluate(`(() => {
+    const v = document.querySelector('video'), r = v.getBoundingClientRect(), s = document.querySelector('#sound').getBoundingClientRect();
+    return {
+      aboveBar: s.bottom <= r.bottom - 40,
+      clickable: document.querySelector('#sound').contains(document.elementFromPoint(s.x + 14, s.y + 14)),
+      fullScreenFree: document.elementFromPoint(r.right - 20, r.bottom - 15) === v,
+    };
+  })()`);
+  const bar = (muted) => ff.evaluate(`Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, 'muted').set.call(document.querySelector('video'), ${muted})`);
+  const state = () => ff.evaluate(`(() => { const v = document.querySelector('video'); return { muted: v.muted, instagram: window.igMuted }; })()`);
+  await bar(false);
+  await sleep(700);
+  const unmuted = await state();
+  await ff.evaluate('window.replay()');
+  const replayed = await state();
+  await bar(true);
+  await sleep(700);
+  const muted = await state();
+  const ok = placed.aboveBar && placed.clickable && placed.fullScreenFree &&
+    !unmuted.muted && !unmuted.instagram && !replayed.muted && muted.muted && muted.instagram;
+  if (!ok) failures++;
+  console.log(`${ok ? 'PASS' : 'FAIL'}  Instagram's volume button above the bar, sound from the bar kept on replay`);
+  if (!ok || process.env.VERBOSE) console.log(`      ${JSON.stringify({ placed, unmuted, replayed, muted })}`);
+}
+
 // Hovers an element, then runs `expression` in the page; `passes` judges its result.
 async function probe(name, url, hover, expression, passes = (result) => result === true) {
   await ff.send('browsingContext.navigate', { context: ff.context, url: `https://www.instagram.com${url}`, wait: 'complete' });
@@ -304,6 +347,7 @@ try {
   await check('no button on small images', '/', { hover: 'header img', expect: null });
 
   await videoControls();
+  await soundButton();
   await check('video ad, id from the video player', '/ads/', { hover: '#videoad video', expect: ['advideo.mp4'] });
   await check('picture ad, largest version shown', '/ads/', { hover: '#photoad img', expect: ['adphoto_n.jpg'] });
   await probe('video ad gets Firefox controls', '/ads/', '#videoad video', `document.querySelector('#videoad video').hasAttribute('controls')`);
